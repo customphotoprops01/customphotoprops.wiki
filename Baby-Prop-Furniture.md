@@ -1,0 +1,3 @@
+Superior craftsmanship and beautiful design come together in our custom-designed furniture collection. Our timeless furniture is inspired by vintage silhouettes, and made to last because of its high quality and durability. Details like piping, tufting, and plush cushions provide these pint-sized pieces with supreme comfort and classic appeal!
+
+[Baby Prop Furniture](https://www.customphotoprops.com/collections/furniture)
